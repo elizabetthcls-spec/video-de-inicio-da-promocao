@@ -1,0 +1,9 @@
+# arquivos de trabalho e fontes baixadas pelo montar.sh
+trabalho/
+fontes/
+__pycache__/
+.venv/
+# chaves e configurações locais
+.env*
+*.pem
+*.key
